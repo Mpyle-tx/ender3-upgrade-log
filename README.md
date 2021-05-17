@@ -4,7 +4,8 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 
 ## Current setup
 
-- Marlin on a Creality 4.2.7 32-bit board
+- Marlin on a BIGTREETECH SKR Mini E3 V2.0
+- BIGTREETECH TFT35 E3 V3.0 color touchscreen
 - Dual-gear Bowden extruder
 
 ## Timeline
@@ -14,6 +15,7 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 | 2020-08 | [Replacement hotend](upgrades/01-2020-08-replacement-hotend.md) |
 | 2020-10 | [Dual-gear Bowden extruder](upgrades/02-2020-10-dual-gear-bowden-extruder.md) |
 | 2021-01 | [Creality 4.2.7 silent mainboard](upgrades/03-2021-01-creality-4-2-7-silent-mainboard.md) |
+| 2021-05 | [SKR Mini E3 V2.0 + TFT35 color touchscreen](upgrades/04-2021-05-skr-mini-e3-v2-tft35.md) |
 
 ## Author
 
