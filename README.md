@@ -4,7 +4,7 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 
 ## Current setup
 
-- Marlin on a BIGTREETECH SKR Mini E3 V2.0
+- Klipper on a BIGTREETECH Manta E3EZ + CB1
 - BIGTREETECH TFT35 E3 V3.0 color touchscreen
 - Sprite Extruder Pro direct drive
 - Dual Z lead screws
@@ -19,6 +19,15 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 | 2021-05 | [SKR Mini E3 V2.0 + TFT35 color touchscreen](upgrades/04-2021-05-skr-mini-e3-v2-tft35.md) |
 | 2022-12 | [Dual Z axis](upgrades/05-2022-12-dual-z-axis.md) |
 | 2023-06 | [Sprite Extruder Pro (direct drive)](upgrades/06-2023-06-sprite-extruder.md) |
+| 2024-03 | [Manta E3EZ + CB1 + Klipper](upgrades/07-2024-03-manta-cb1-klipper.md) |
+
+## Electronics
+
+![Electronics diagram](docs/figures/electronics.svg)
+
+## Klipper config
+
+[`config/printer-upgrades.cfg`](config/printer-upgrades.cfg) holds the sections added on top of Klipper's Manta E3EZ sample config; [`config/macros.cfg`](config/macros.cfg) holds helper macros. Lines marked `# FROM SAMPLE` take their pin names from the sample file.
 
 ## Author
 
