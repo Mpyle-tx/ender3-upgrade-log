@@ -4,11 +4,12 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 
 ## Current setup
 
-- Klipper on a BIGTREETECH Manta E3EZ + CB1
+- Klipper on a BIGTREETECH Manta E3EZ + CB2
 - BIGTREETECH TFT35 E3 V3.0 color touchscreen
 - Sprite Extruder Pro direct drive
 - Dual Z lead screws
 - CR Touch auto bed leveling with Klipper bed mesh
+- Raspberry Pi camera in Fluidd
 
 ## Timeline
 
@@ -22,6 +23,7 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 | 2023-06 | [Sprite Extruder Pro (direct drive)](upgrades/06-2023-06-sprite-extruder.md) |
 | 2024-03 | [Manta E3EZ + CB1 + Klipper](upgrades/07-2024-03-manta-cb1-klipper.md) |
 | 2024-12 | [CR Touch auto bed leveling](upgrades/08-2024-12-cr-touch-auto-bed-leveling.md) |
+| 2025-04 | [CB2 upgrade + Pi camera](upgrades/09-2025-04-cb2-camera.md) |
 
 ## Electronics
 

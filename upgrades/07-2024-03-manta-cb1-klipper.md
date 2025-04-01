@@ -30,3 +30,4 @@ Printed a new case and lid sized for the Manta and CB1, mounted the board inside
 ![Electronics diagram](../docs/figures/electronics.svg)
 
 ![Manta E3EZ driver assignments](../docs/figures/manta-drivers.svg)
+- **Update 2025-04:** CB1 replaced by a CB2 ([2025-04](09-2025-04-cb2-camera.md)).
