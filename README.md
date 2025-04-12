@@ -10,6 +10,7 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 - Dual Z lead screws
 - CR Touch auto bed leveling with Klipper bed mesh
 - Raspberry Pi camera in Fluidd
+- ADXL345 input shaping
 
 ## Timeline
 
@@ -24,6 +25,7 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 | 2024-03 | [Manta E3EZ + CB1 + Klipper](upgrades/07-2024-03-manta-cb1-klipper.md) |
 | 2024-12 | [CR Touch auto bed leveling](upgrades/08-2024-12-cr-touch-auto-bed-leveling.md) |
 | 2025-04 | [CB2 upgrade + Pi camera](upgrades/09-2025-04-cb2-camera.md) |
+| 2025-04 | [ADXL345 input shaping](upgrades/10-2025-04-adxl345-input-shaping.md) |
 
 ## Electronics
 
