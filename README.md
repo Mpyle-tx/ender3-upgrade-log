@@ -16,6 +16,8 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 
 ## Timeline
 
+![Build timeline](docs/figures/timeline.svg)
+
 | Date | Upgrade |
 |---|---|
 | 2020-08 | [Replacement hotend](upgrades/01-2020-08-replacement-hotend.md) |
@@ -30,6 +32,20 @@ Running log of the upgrades on my Creality Ender 3. I add an entry each time som
 | 2025-04 | [ADXL345 input shaping](upgrades/10-2025-04-adxl345-input-shaping.md) |
 | 2025-09 | [Linear rails, tensioners, and bed](upgrades/11-2025-09-rails-tensioners-bed.md) |
 | 2025-09 | [LED light bars](upgrades/12-2025-09-led-light-bars.md) |
+
+## Staged upgrade guide
+
+![Recommended upgrade order](docs/figures/upgrade-order.svg)
+
+Looking back, this is the order I'd recommend for anyone doing the same build — motion system first, toolhead, electronics, finishing touches, and tuning last. Start with the [guide overview](docs/guide/README.md) for warnings, equipment, and key terms.
+
+1. [Motion system](docs/guide/stage-1-motion.md)
+2. [Toolhead](docs/guide/stage-2-toolhead.md)
+3. [Electronics (the brains)](docs/guide/stage-3-electronics.md)
+4. [Finishing touches](docs/guide/stage-4-finishing.md)
+5. [Tuning](docs/guide/stage-5-tuning.md)
+
+See also [troubleshooting](docs/guide/troubleshooting.md) and [works cited](SOURCES.md).
 
 ## Electronics
 
